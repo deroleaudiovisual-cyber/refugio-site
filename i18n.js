@@ -7,7 +7,7 @@ pt: {
   galAlt: 'Foto do Refúgio Ilha Grande',
   tab_praia: 'A praia', tab_saracura: 'Casa Saracura', tab_tangara: 'Casa Tangará',
   yes: ['Wi-Fi Starlink','Roupa de cama e toalhas','Chuveiro quente','Ventilador em todos os quartos','Cozinha equipada com geladeira e freezer','Café, açúcar, sal e azeite','Stand up paddle','Snorkel','Cadeiras e guarda-sol','Drinque de cortesia no Marola','Pet friendly, com aviso prévio'],
-  no: ['Ar-condicionado','Piscina','Café da manhã ou refeições','Limpeza durante a estadia','Mercado por perto'],
+  no: ['Ar-condicionado','Piscina','Limpeza durante a estadia','Mercado por perto'],
   routes: [
     ['Vila do Abraão','Lancha privativa','15–20 min',20],
     ['Conceição de Jacareí','Lancha privativa desde o Cais de Turismo','30 min',30],
@@ -69,7 +69,7 @@ en: {
   galAlt:'Refúgio Ilha Grande photo',
   tab_praia:'The beach', tab_saracura:'Casa Saracura', tab_tangara:'Casa Tangará',
   yes:['Starlink Wi-Fi','Bed linen and towels','Hot shower','Fans in every room','Equipped kitchen with fridge and freezer','Coffee, sugar, salt and oil','Stand up paddle','Snorkel gear','Beach chairs and umbrellas','Complimentary cocktail at Marola','Pet friendly, with prior notice'],
-  no:['Air conditioning','Pool','Breakfast or meals','Cleaning during your stay','Shops nearby'],
+  no:['Air conditioning','Pool','Cleaning during your stay','Shops nearby'],
   routes:[
     ['Vila do Abraão','Private boat','15–20 min',20],
     ['Conceição de Jacareí','Private boat from the tourist pier','30 min',30],
@@ -131,7 +131,7 @@ es: {
   galAlt:'Foto del Refúgio Ilha Grande',
   tab_praia:'La playa', tab_saracura:'Casa Saracura', tab_tangara:'Casa Tangará',
   yes:['Wi-Fi Starlink','Ropa de cama y toallas','Ducha caliente','Ventilador en todos los cuartos','Cocina equipada con heladera y freezer','Café, azúcar, sal y aceite','Stand up paddle','Snorkel','Sillas y sombrillas','Cóctel de cortesía en el Marola','Pet friendly, con aviso previo'],
-  no:['Aire acondicionado','Pileta','Desayuno o comidas','Limpieza durante la estadía','Supermercado cerca'],
+  no:['Aire acondicionado','Pileta','Limpieza durante la estadía','Supermercado cerca'],
   routes:[
     ['Vila do Abraão','Lancha privada','15–20 min',20],
     ['Conceição de Jacareí','Lancha privada desde el Cais de Turismo','30 min',30],
