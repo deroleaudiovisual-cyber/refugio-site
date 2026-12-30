@@ -93,7 +93,7 @@ en: {
     ['During your stay','Fancy dinner or a stroll in Vila do Abraão? Our boat takes you there and back.']
   ],
   tk:'Exclusive for guests', th:'Private boat tours',
-  tp:'A trip of your own to the most beautiful corners of Ilha Grande, leaving from and returning to the Refúgio beach. By small boat or speedboat, for up to 6 people, with a lunch stop.',
+  tp:'A trip of your own to the most beautiful corners of Ilha Grande. The boat picks you up at the door of the house and brings you back, at the time you choose. By small boat or speedboat, for up to 6 people, with a lunch stop.',
   tinc:['Small boat or speedboat','Snorkel mask','Cooler with ice and water','Speaker','Ball and floats','Fresh-water shower'],
   tstops:'Ask us about the stops', tlunch:'Lunch at', tlunch2:'Lunch at a floating restaurant', tboth:'Small boat or speedboat',
   tn:'Groups of 7 or more: on request. Tours depend on sea conditions.', tcta:'Ask for prices and dates',
@@ -168,7 +168,7 @@ es: {
     ['Durante la estadía','¿Querés cenar o pasear por Vila do Abraão? Nuestra lancha te lleva y te trae.']
   ],
   tk:'Exclusivo para huéspedes', th:'Paseos privados en lancha',
-  tp:'Un paseo solo para ustedes por los rincones más lindos de Ilha Grande, saliendo y volviendo desde la playa del Refúgio. En bote o lancha, para hasta 6 personas, con parada para almorzar.',
+  tp:'Un paseo solo para ustedes por los rincones más lindos de Ilha Grande. El barco los busca en la puerta de la casa y los trae de vuelta, en el horario que elijan. En bote o lancha, para hasta 6 personas, con parada para almorzar.',
   tinc:['Bote o lancha','Máscara de buceo','Conservadora con hielo y agua','Parlante','Pelota y flotadores','Duchita de agua dulce'],
   tstops:'Consultá las paradas del recorrido', tlunch:'Almuerzo en', tlunch2:'Almuerzo en restaurante flotante', tboth:'Bote o lancha',
   tn:'Grupos de 7 personas o más: a consultar. Los paseos dependen del estado del mar.', tcta:'Consultar precios y fechas',
