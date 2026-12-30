@@ -9,7 +9,7 @@
 <meta name="description" content="Duas casas de pescadores reformadas, pé na areia, na Praia do Mangue, Ilha Grande (Angra dos Reis, RJ). Casa Tangará e Casa Saracura. Reservas pelo WhatsApp.">
 <meta property="og:title" content="Refúgio Ilha Grande · Praia do Mangue">
 <meta property="og:description" content="Duas casas pé na areia na Praia do Mangue, Ilha Grande. Reservas pelo WhatsApp.">
-<meta property="og:image" content="img/hero-poster.jpg">
+<meta property="og:image" content="img/portada.jpg">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -54,7 +54,7 @@ header .wa{min-height:40px;padding:0 16px;font-size:14px}
 
 /* hero */
 .hero{position:relative;min-height:min(88vh,760px);display:grid;align-items:end;color:#fff;padding:0}
-.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#3b4a3a}
+.hero picture{position:absolute;inset:0}.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}@media(max-width:700px){.hero img{object-position:50% 20%}}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(40,25,15,.05) 30%,rgba(40,25,15,.8))}
 .hero .wrap{position:relative;z-index:1;padding-bottom:64px;width:100%}
 .hero h1{font-size:clamp(38px,6.4vw,72px);max-width:15ch;margin-bottom:.3em}
@@ -228,7 +228,7 @@ footer a{color:#f6ece2}
 <main id="top">
 
 <section class="hero">
-  <video id="herovid" muted loop playsinline preload="metadata" poster="img/hero-poster.jpg" aria-label="Vista aérea da Praia do Mangue: duas pessoas correm da casa até as pranchas de stand up" data-ta="althero"></video>
+  <picture><source media="(max-width:700px)" srcset="img/portada-m.jpg"><img src="img/portada.jpg" alt="Praia do Mangue vista do alto: a casa entre a mata, a areia e duas pranchas de stand up no mar verde" data-ta="althero"></picture>
   <div class="wrap">
     <div class="where" data-t="where">Praia do Mangue · Ilha Grande · Angra dos Reis, RJ</div>
     <h1 data-t="h1">Duas casas pé na areia, longe de tudo</h1>
@@ -468,9 +468,6 @@ const nav=(navigator.language||'pt').slice(0,2);
 lang=saved||(['pt','en','es'].includes(nav)?nav:'en');
 render();
 
-{const v=document.getElementById('herovid');const m=matchMedia('(max-width:700px) and (orientation:portrait)').matches;
-v.poster=m?'img/hero-poster-m.jpg':'img/hero-poster.jpg';
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches){v.src=m?'img/hero-m.mp4':'img/hero.mp4';v.play().catch(()=>{})}}
 
 const gal=document.getElementById('gal');
 document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){album=b.dataset.a;render()}});
