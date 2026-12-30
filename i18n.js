@@ -6,27 +6,36 @@ pt: {
   msgHouse: 'Olá! Vi o site do Refúgio Ilha Grande e gostaria de consultar disponibilidade da Casa %s. Datas: ... Pessoas: ...',
   galAlt: 'Foto do Refúgio Ilha Grande',
   tab_praia: 'A praia', tab_saracura: 'Casa Saracura', tab_tangara: 'Casa Tangará',
-  yes: ['Wi-Fi Starlink','Roupa de cama e toalhas','Chuveiro quente','Ventilador em todos os quartos','Cozinha equipada com geladeira e freezer','Açúcar, sal e azeite','Stand up paddle','Snorkel','Cadeiras e guarda-sol','Drinque de cortesia no Marola','Pet friendly, com aviso prévio'],
+  yes: ['Wi-Fi Starlink','Roupa de cama e toalhas','Chuveiro quente','Ventilador em todos os quartos','Cozinha equipada com geladeira e freezer','Açúcar, sal e azeite','Stand up paddle','Rede nas duas casas','Cadeiras e guarda-sol','Drinque de cortesia no Marola','Pet friendly, com aviso prévio'],
   no: ['Ar-condicionado','Piscina','Limpeza durante a estadia','Mercado por perto'],
   routes: [
     ['Vila do Abraão','Lancha privativa','15–20 min',20],
     ['Conceição de Jacareí','Lancha privativa desde o Cais de Turismo','30 min',30],
     ['Angra dos Reis','Lancha privativa desde o Cais do Carmo','40–60 min',60],
     ['Trilha desde Abraão','A pé, dificuldade média','~1h30',90],
-    ['Rio de Janeiro','Carro até Conceição + lancha','~3 h',180]
+    ['Rio de Janeiro','Carro busca você onde estiver + lancha','~3 h',180]
   ],
+  ways: [
+    ['Privativo, porta a porta','A lancha busca só o seu grupo no cais e deixa na porta da casa. Do Rio, um carro busca você onde estiver.'],
+    ['Sem horário limite','Você escolhe a hora. Sugerimos viajar de dia; depois das 18h há um acréscimo.'],
+    ['Compartilhado','Van e barco até a Vila do Abraão e, de lá, escuna ou táxi-boat até a Praia do Pouso, com saídas pela manhã.'],
+    ['Durante a estadia','Quer jantar ou passear na Vila do Abraão? Nossa lancha leva e traz você.']
+  ],
+  tinc: ['Bote ou lancha','Máscara de mergulho','Cooler com gelo e água mineral','Caixinha de som','Bola e flutuadores','Chuveirinho de água doce'],
+  tstops: 'Consulte as paradas do roteiro', tlunch: 'Almoço em', tlunch2: 'Almoço em restaurante flutuante', tboth: 'Bote ou lancha',
+  msgTour: 'Olá! Vi o site do Refúgio Ilha Grande e gostaria de saber valores e datas dos passeios privativos. Roteiro: ... Data: ... Pessoas: ...',
   walk: [['Praia do Pouso','3 min',3],['Lopes Mendes','20–25 min',25],['Praia das Palmas','30–40 min',40],['Santo Antônio','~35 min',35]],
   info: [
     ['Check-in e check-out','Entrada a partir das 14h e saída até as 11h. O ideal é chegar entre 14h e 17h30. Mínimo de 2 noites.'],
     ['Traga as compras','Não há mercado na praia. Faça as compras no continente ou em Abraão antes de vir; a cozinha está pronta para você cozinhar.'],
     ['Energia solar','A casa funciona com energia solar e gerador. Carregar celular e notebook, sim; secador, chapinha e ferro, não.'],
     ['Água','Há filtro na torneira da cozinha, mas recomendamos água mineral para beber.'],
-    ['Pets','Seu pet é bem-vindo com aviso prévio, sempre acompanhado. Silêncio das 22h às 8h para todos.'],
+    ['Pets','Seu pet é bem-vindo com aviso prévio, sempre acompanhado. Toalha exclusiva e pote de água por nossa conta.'],
     ['Clima de ilha','O tempo muda rápido na Ilha Grande. Verão quente e com chuvas, inverno mais fresco e seco. Bonito o ano todo.']
   ]
 },
 en: {
-  nav1:'The houses', nav2:'Getting here', nav3:'Around', nav4:'Good to know', book:'Book',
+  nav1:'The houses', nav2:'Getting here', nav3:'Around', nav4:'Good to know', nav5:'Boat tours', book:'Book',
   where:'Praia do Mangue · Ilha Grande · Angra dos Reis, Brazil',
   h1:'Two beachfront houses, far from it all',
   sub:'Restored former fishermen’s houses facing the sea, on a quiet beach inside a protected area.',
@@ -34,7 +43,7 @@ en: {
   f1:'houses, 60 m apart', f2b:'up to 14', f2:'guests across both houses', f3:'Wi-Fi good for remote work', f4b:'15–20 min', f4:'by boat from Abraão',
   ih:'A real hideaway, away from Vila do Abraão',
   ip1:'The Refúgio sits on Praia do Mangue, a calm cove on Ilha Grande surrounded by Atlantic rainforest. Two former fishermen’s houses, lovingly restored, opening straight onto the sand.',
-  ip2:'No cars and no crowds: just sea, trails, stand up paddle, snorkeling and rest. There is no road access to the island, so we arrange your boat transfer to the door.',
+  ip2:'No cars and no crowds: just sea, trails, stand up paddle, boat trips and rest. There is no road access to the island, so we arrange your boat transfer to the door.',
   hh:'The houses', hp:'Book a whole house, a single suite, or both houses together for groups of up to 14.',
   tant:'Whole house · up to 5 guests', tanp:'A private two-bedroom house, ideal for families and friends.',
   tan1:'1 double bedroom and 1 bedroom with 3 single beds', tan2:'Bathroom, its own kitchen and a barbecue', tan3:'Hammock, Starlink Wi-Fi and sea views',
@@ -47,7 +56,7 @@ en: {
   gh:'Get to know the Refúgio',
   ich:'What’s included', icp:'Everything you need to enjoy the sea and cook at home. Simple, with the essentials well looked after.',
   iyes:'Included', ino:'What we don’t have',
-  ch:'Getting here', cp:'There is no road access to Ilha Grande. We arrange private door-to-door transfers between 8 am and 5 pm, booked in advance.',
+  ch:'Getting here', cp:'There is no road access to Ilha Grande. Our private transfer picks you up in Rio or at the pier and drops you at the door of the house, at a time you choose.',
   c2h:'On foot or on your own',
   c2p1:'If you prefer to walk, you can reach us from Vila do Abraão on a moderate trail of about 1 h 30.',
   c2p2:'You can also get to Vila do Abraão with shared transfers (van + boat) and, from there, continue to Praia do Pouso by schooner or water taxi at the morning departure times, or book a private transfer straight to the door of the house.',
@@ -68,27 +77,40 @@ en: {
   msgHouse:'Hi! I saw the Refúgio Ilha Grande website and would like to check availability for Casa %s. Dates: ... Guests: ...',
   galAlt:'Refúgio Ilha Grande photo',
   tab_praia:'The beach', tab_saracura:'Casa Saracura', tab_tangara:'Casa Tangará',
-  yes:['Starlink Wi-Fi','Bed linen and towels','Hot shower','Fans in every room','Equipped kitchen with fridge and freezer','Sugar, salt and oil','Stand up paddle','Snorkel gear','Beach chairs and umbrellas','Complimentary cocktail at Marola','Pet friendly, with prior notice'],
+  yes:['Starlink Wi-Fi','Bed linen and towels','Hot shower','Fans in every room','Equipped kitchen with fridge and freezer','Sugar, salt and oil','Stand up paddle','Hammock in both houses','Beach chairs and umbrellas','Complimentary cocktail at Marola','Pet friendly, with prior notice'],
   no:['Air conditioning','Pool','Cleaning during your stay','Shops nearby'],
   routes:[
     ['Vila do Abraão','Private boat','15–20 min',20],
     ['Conceição de Jacareí','Private boat from the tourist pier','30 min',30],
     ['Angra dos Reis','Private boat from Cais do Carmo','40–60 min',60],
     ['Trail from Abraão','On foot, medium difficulty','~1 h 30',90],
-    ['Rio de Janeiro','Car to Conceição + boat','~3 h',180]
+    ['Rio de Janeiro','Car pick-up wherever you are + boat','~3 h',180]
   ],
+  ways:[
+    ['Private, door to door','The boat picks up only your group at the pier and drops you at your door. From Rio, a car collects you wherever you are.'],
+    ['No time limit','You choose the time. We suggest travelling by day; after 6 pm there is a surcharge.'],
+    ['Shared','Van and boat to Vila do Abraão, then a schooner or water taxi to Praia do Pouso, with morning departures.'],
+    ['During your stay','Fancy dinner or a stroll in Vila do Abraão? Our boat takes you there and back.']
+  ],
+  tk:'Exclusive for guests', th:'Private boat tours',
+  tp:'A trip of your own to the most beautiful corners of Ilha Grande, leaving from and returning to the Refúgio beach. By small boat or speedboat, for up to 6 people, with a lunch stop.',
+  tinc:['Small boat or speedboat','Snorkel mask','Cooler with ice and water','Speaker','Ball and floats','Fresh-water shower'],
+  tstops:'Ask us about the stops', tlunch:'Lunch at', tlunch2:'Lunch at a floating restaurant', tboth:'Small boat or speedboat',
+  tn:'Groups of 7 or more: on request. Tours depend on sea conditions.', tcta:'Ask for prices and dates',
+  alttour:'Rocks and crystal-clear water from above, with a boat nearby',
+  msgTour:'Hi! I saw the Refúgio Ilha Grande website and would like prices and dates for the private boat tours. Tour: ... Date: ... Guests: ...',
   walk:[['Praia do Pouso','3 min',3],['Lopes Mendes','20–25 min',25],['Praia das Palmas','30–40 min',40],['Santo Antônio','~35 min',35]],
   info:[
     ['Check-in and check-out','Check-in from 2 pm, check-out by 11 am. Ideally arrive between 2 pm and 5:30 pm. 2-night minimum.'],
     ['Bring your groceries','There are no shops on the beach. Stock up on the mainland or in Abraão; the kitchen is ready for you to cook.'],
     ['Solar power','The houses run on solar power and a generator. Phones and laptops are fine; hair dryers, straighteners and irons are not.'],
     ['Water','There is a filter on the kitchen tap, but we recommend bottled water for drinking.'],
-    ['Pets','Your pet is welcome with prior notice and always supervised. Quiet hours 10 pm to 8 am for everyone.'],
+    ['Pets','Your pet is welcome with prior notice and always supervised. A pet towel and water bowl are on us.'],
     ['Island weather','Weather changes fast on Ilha Grande. Hot, rainy summers and cooler, drier winters. Beautiful all year round.']
   ]
 },
 es: {
-  nav1:'Las casas', nav2:'Cómo llegar', nav3:'Alrededores', nav4:'Bueno saber', book:'Reservar',
+  nav1:'Las casas', nav2:'Cómo llegar', nav3:'Alrededores', nav4:'Bueno saber', nav5:'Paseos', book:'Reservar',
   where:'Praia do Mangue · Ilha Grande · Angra dos Reis, Brasil',
   h1:'Dos casas frente al mar, lejos de todo',
   sub:'Antiguas casas de pescadores renovadas, frente al mar, en una playa tranquila dentro de un área protegida.',
@@ -96,7 +118,7 @@ es: {
   f1:'casas a 60 m una de otra', f2b:'hasta 14', f2:'huéspedes en las dos casas', f3:'Wi-Fi apto para teletrabajo', f4b:'15–20 min', f4:'en lancha desde Abraão',
   ih:'Un refugio de verdad, lejos de Vila do Abraão',
   ip1:'El Refúgio está en la Praia do Mangue, una ensenada tranquila de Ilha Grande rodeada de mata atlántica. Son dos antiguas casas de pescadores, renovadas con cariño y con salida directa a la arena.',
-  ip2:'Acá no hay autos ni ruido: el plan es mar, senderos, stand up paddle, snorkel y descanso. La isla no tiene acceso en auto, así que coordinamos tu traslado en lancha hasta la puerta de casa.',
+  ip2:'Acá no hay autos ni ruido: el plan es mar, senderos, stand up paddle, paseos en lancha y descanso. La isla no tiene acceso en auto, así que coordinamos tu traslado en lancha hasta la puerta de casa.',
   hh:'Las casas', hp:'Reservá una casa entera, una suite o las dos casas juntas para grupos de hasta 14 personas.',
   tant:'Casa entera · hasta 5 personas', tanp:'Casa privada de dos habitaciones, ideal para familias y amigos.',
   tan1:'1 habitación matrimonial y 1 habitación con 3 camas individuales', tan2:'Baño, cocina propia y parrilla', tan3:'Hamaca, Wi-Fi Starlink y vista al mar',
@@ -109,7 +131,7 @@ es: {
   gh:'Conocé el Refúgio',
   ich:'Qué está incluido', icp:'Todo para disfrutar del mar y cocinar en casa. Simple, con lo esencial bien cuidado.',
   iyes:'Incluido', ino:'No tenemos',
-  ch:'Cómo llegar', cp:'Ilha Grande no tiene acceso en auto. Coordinamos traslados privados puerta a puerta, de 8 a 17 h, con reserva anticipada.',
+  ch:'Cómo llegar', cp:'Ilha Grande no tiene acceso en auto. Nuestro traslado privado te busca en Río o en el muelle y te deja en la puerta de la casa, a la hora que elijas.',
   c2h:'Por el sendero o por tu cuenta',
   c2p1:'Para quienes prefieren caminar, se puede llegar desde Vila do Abraão por un sendero de dificultad moderada, de aproximadamente 1 h 30.',
   c2p2:'También se puede llegar a Vila do Abraão con traslados compartidos (van + barco) y, desde ahí, seguir hasta la Praia do Pouso en escuna o taxi-boat, en los horarios de la mañana, o contratar un traslado privado directo hasta la puerta de la casa.',
@@ -130,22 +152,35 @@ es: {
   msgHouse:'¡Hola! Vi la web del Refúgio Ilha Grande y quisiera consultar disponibilidad de la Casa %s. Fechas: ... Personas: ...',
   galAlt:'Foto del Refúgio Ilha Grande',
   tab_praia:'La playa', tab_saracura:'Casa Saracura', tab_tangara:'Casa Tangará',
-  yes:['Wi-Fi Starlink','Ropa de cama y toallas','Ducha caliente','Ventilador en todos los cuartos','Cocina equipada con heladera y freezer','Azúcar, sal y aceite','Stand up paddle','Snorkel','Sillas y sombrillas','Cóctel de cortesía en el Marola','Pet friendly, con aviso previo'],
+  yes:['Wi-Fi Starlink','Ropa de cama y toallas','Ducha caliente','Ventilador en todos los cuartos','Cocina equipada con heladera y freezer','Azúcar, sal y aceite','Stand up paddle','Hamaca en las dos casas','Sillas y sombrillas','Cóctel de cortesía en el Marola','Pet friendly, con aviso previo'],
   no:['Aire acondicionado','Pileta','Limpieza durante la estadía','Supermercado cerca'],
   routes:[
     ['Vila do Abraão','Lancha privada','15–20 min',20],
     ['Conceição de Jacareí','Lancha privada desde el Cais de Turismo','30 min',30],
     ['Angra dos Reis','Lancha privada desde el Cais do Carmo','40–60 min',60],
     ['Sendero desde Abraão','A pie, dificultad media','~1 h 30',90],
-    ['Río de Janeiro','Auto hasta Conceição + lancha','~3 h',180]
+    ['Río de Janeiro','Auto que te busca donde estés + lancha','~3 h',180]
   ],
+  ways:[
+    ['Privado, puerta a puerta','La lancha busca solo a tu grupo en el muelle y te deja en la puerta de la casa. Desde Río, un auto te busca donde estés.'],
+    ['Sin horario límite','Vos elegís la hora. Sugerimos viajar de día; después de las 18 h hay un recargo.'],
+    ['Compartido','Van y barco hasta Vila do Abraão y, desde ahí, escuna o taxi-boat hasta la Praia do Pouso, con salidas a la mañana.'],
+    ['Durante la estadía','¿Querés cenar o pasear por Vila do Abraão? Nuestra lancha te lleva y te trae.']
+  ],
+  tk:'Exclusivo para huéspedes', th:'Paseos privados en lancha',
+  tp:'Un paseo solo para ustedes por los rincones más lindos de Ilha Grande, saliendo y volviendo desde la playa del Refúgio. En bote o lancha, para hasta 6 personas, con parada para almorzar.',
+  tinc:['Bote o lancha','Máscara de buceo','Conservadora con hielo y agua','Parlante','Pelota y flotadores','Duchita de agua dulce'],
+  tstops:'Consultá las paradas del recorrido', tlunch:'Almuerzo en', tlunch2:'Almuerzo en restaurante flotante', tboth:'Bote o lancha',
+  tn:'Grupos de 7 personas o más: a consultar. Los paseos dependen del estado del mar.', tcta:'Consultar precios y fechas',
+  alttour:'Piedras y agua cristalina desde arriba, con un barco al lado',
+  msgTour:'¡Hola! Vi la web del Refúgio Ilha Grande y quisiera saber precios y fechas de los paseos privados. Recorrido: ... Fecha: ... Personas: ...',
   walk:[['Praia do Pouso','3 min',3],['Lopes Mendes','20–25 min',25],['Praia das Palmas','30–40 min',40],['Santo Antônio','~35 min',35]],
   info:[
     ['Check-in y check-out','Entrada desde las 14 h y salida hasta las 11 h. Lo ideal es llegar entre las 14 y las 17:30. Mínimo 2 noches.'],
     ['Traé las compras','No hay supermercado en la playa. Hacé las compras en el continente o en Abraão; la cocina está lista para que cocines.'],
     ['Energía solar','La casa funciona con energía solar y generador. Cargar celular y notebook, sí; secador, planchita y plancha, no.'],
     ['Agua','Hay filtro en la canilla de la cocina, pero recomendamos agua mineral para tomar.'],
-    ['Mascotas','Tu mascota es bienvenida con aviso previo y siempre acompañada. Silencio de 22 a 8 h para todos.'],
+    ['Mascotas','Tu mascota es bienvenida con aviso previo y siempre acompañada. Toalla exclusiva y bebedero por nuestra cuenta.'],
     ['Clima de isla','El tiempo cambia rápido en Ilha Grande. Verano cálido y con lluvias, invierno más fresco y seco. Linda todo el año.']
   ]
 }

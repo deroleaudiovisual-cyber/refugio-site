@@ -135,6 +135,36 @@ header .wa{min-height:40px;padding:0 16px;font-size:14px}
 .getthere img{border-radius:16px;width:100%;aspect-ratio:16/10;object-fit:cover}
 @media(max-width:860px){.getthere .split{grid-template-columns:1fr}}
 
+/* ways */
+.ways{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:40px}
+.ways article{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:20px}
+.ways h3{color:#fff;font-size:18px;margin-bottom:.4em}
+.ways p{font-size:15px;margin:0;color:#f3e4d6}
+@media(max-width:980px){.ways{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.ways{grid-template-columns:1fr}}
+
+/* tours */
+.tours{background:var(--sand)}
+.kick{display:inline-block;font:600 13px Poppins,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--brand);margin-bottom:10px}
+.tourhead{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center}
+.tourhead img{border-radius:18px;width:100%;aspect-ratio:4/3;object-fit:cover}
+.tourhead .chips{margin-top:6px}
+.tourhead .chips li{background:var(--bg)}
+.tourgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
+.tour{background:var(--bg);border-radius:18px;padding:22px;border-top:5px solid var(--brand);display:flex;flex-direction:column}
+.tour h3{font-size:21px;margin-bottom:.5em}
+.tour ul{list-style:none;padding:0;margin:0 0 14px;font-size:15px;color:var(--soft)}
+.tour li{padding:3px 0 3px 18px;position:relative}
+.tour li::before{content:"";position:absolute;left:2px;top:.75em;width:7px;height:7px;border-radius:50%;background:var(--acc)}
+.tour p{margin:auto 0 0;font-size:14px;font-weight:500;color:var(--sea)}
+:root[data-theme=dark] .tour p{color:#e0b893}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .tour p{color:#e0b893}}
+.tourfoot{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between;margin-top:28px}
+.tourfoot .note{margin:0}
+@media(max-width:1000px){.tourgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.tourhead{grid-template-columns:1fr}.tourhead img{aspect-ratio:16/10}}
+@media(max-width:520px){.tourgrid{grid-template-columns:1fr}}
+
 /* around */
 .around{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
 .around img{border-radius:18px;width:100%;aspect-ratio:3/4;object-fit:cover}
@@ -182,6 +212,7 @@ footer a{color:#f6ece2}
     <nav aria-label="Menu">
       <a href="#casas" data-t="nav1">As casas</a>
       <a href="#chegar" data-t="nav2">Como chegar</a>
+      <a href="#passeios" data-t="nav5">Passeios</a>
       <a href="#arredores" data-t="nav3">Arredores</a>
       <a href="#saber" data-t="nav4">Bom saber</a>
     </nav>
@@ -225,7 +256,7 @@ footer a{color:#f6ece2}
     <div>
       <h2 data-t="ih">Um refúgio de verdade, fora da Vila do Abraão</h2>
       <p class="lead" data-t="ip1">O Refúgio fica na Praia do Mangue, uma enseada calma da Ilha Grande cercada de mata atlântica. São duas antigas casas de pescadores, reformadas com carinho e com saída direta para a areia.</p>
-      <p data-t="ip2">Aqui não há carros nem agito: o programa é mar, trilha, stand up paddle, snorkel e descanso. A ilha não tem acesso de carro, e nós coordenamos o seu traslado de barco até a porta de casa.</p>
+      <p data-t="ip2">Aqui não há carros nem agito: o programa é mar, trilha, stand up paddle, passeios de lancha e descanso. A ilha não tem acesso de carro, e nós coordenamos o seu traslado de barco até a porta de casa.</p>
     </div>
     <img src="img/muelle.jpg" alt="Vista para o mar entre coqueiros, com o píer, veleiros e ilhas ao fundo" data-ta="altintro" loading="lazy">
   </div>
@@ -299,8 +330,9 @@ footer a{color:#f6ece2}
 <section class="getthere" id="chegar">
   <div class="wrap">
     <h2 data-t="ch">Como chegar</h2>
-    <p class="lead" data-t="cp">A Ilha Grande não tem acesso de carro. Coordenamos traslados privados de porta a porta, das 8h às 17h, com reserva antecipada.</p>
+    <p class="lead" data-t="cp">A Ilha Grande não tem acesso de carro. Nosso traslado privativo busca você no Rio ou no cais e deixa na porta da casa, no horário que você combinar.</p>
     <div class="routes" id="routes"></div>
+    <div class="ways" id="ways"></div>
     <div class="split">
       <img src="img/lancha.jpg" alt="Lancha cruzando a baía entre ilhas e mata atlântica" data-ta="altboat" loading="lazy">
       <div>
@@ -310,6 +342,25 @@ footer a{color:#f6ece2}
         <p data-t="c2p3">Vai viajar de carro? Recomendamos deixar o veículo em um estacionamento em Conceição de Jacareí e seguir de barco até o Refúgio.</p>
         <p data-t="c2p4">Entre em contato pelo WhatsApp com a data da viagem, o número de pessoas e o local de partida. Nossa equipe ajudará você a escolher a melhor opção de traslado.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="tours" id="passeios">
+  <div class="wrap">
+    <div class="tourhead">
+      <div>
+        <span class="kick" data-t="tk">Exclusivo para hóspedes</span>
+        <h2 data-t="th">Passeios privativos de lancha</h2>
+        <p class="lead" data-t="tp">Um passeio só seu pelos cantos mais bonitos da Ilha Grande, saindo e voltando da praia do Refúgio. De bote ou de lancha, para até 6 pessoas, com parada para almoço.</p>
+        <ul class="chips" id="tinc"></ul>
+      </div>
+      <img src="img/p0316.jpg" alt="Pedras e água cristalina vistas do alto, com um barco ao lado" data-ta="alttour" loading="lazy">
+    </div>
+    <div class="tourgrid" id="tours"></div>
+    <div class="tourfoot">
+      <p class="note" data-t="tn">Grupos de 7 pessoas ou mais: sob consulta. Os passeios dependem das condições do mar.</p>
+      <a class="btn wa js-wa" data-msg="msgTour" href="https://wa.me/5575998399593" target="_blank" rel="noopener"><span data-t="tcta">Consultar valores e datas</span></a>
     </div>
   </div>
 </section>
@@ -371,6 +422,16 @@ footer a{color:#f6ece2}
 const WA='5575998399593';
 const albums={praia:['muelle','hero','pier','trapiche','areia','ponta','baia','mar','lancha','lopes','p0344','p0316','p3156','p3117','p3106'],tangara:['t3337','t3593','t3314','t3316','t3318','t3325','t3326','t3329','t3404','t3406','t3413','t3410','t3599'],saracura:['s9827','s9807','s9785','s9779','s9776','s9801','s9872','s9821','s9813','s9818','s9826','s9883','s9846','s9844','s9847','s9841','s9865','cozinha','cozinha2','fogao','pia','canto']};
 let album='praia';
+const TOURS=[
+ ['Lagoa Azul',['Lagoa Azul','Ilha dos Macacos','Praia do Barreto','Praia do Iguaçu'],'Saco do Céu'],
+ ['Meia Volta',['Lagoa Azul','Bananal Pequeno','Ubatubinha','Parcel do Aripeba','Lagoa Verde'],'Maguariqueçaba'],
+ ['Volta à Ilha',['Parnaioca','Aventureiro','Praia dos Meros','Lagoa Azul'],'Maguariqueçaba'],
+ ['Ilhas Paradisíacas',['Dentista','Piedade','Botinas','Cataguases'],'Praia da Fazenda'],
+ ['Gruta do Acaiá',['Freguesia de Santana','Gruta do Acaiá','Araçatibinha','Lagoa Verde'],''],
+ ['Lopes Mendes',[],null],
+ ['Super Sul',[],null],
+ ['Super Meia Volta',[],null]
+];
 let lang='pt';
 const pt={};
 document.querySelectorAll('[data-t]').forEach(e=>pt[e.dataset.t]=e.innerHTML);
@@ -384,7 +445,7 @@ function render(){
   document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));
   document.querySelectorAll('.js-wa').forEach(a=>{
     const h=a.dataset.house;
-    const msg=h?L('msgHouse').replace('%s',h):L('msg');
+    const msg=a.dataset.msg?L(a.dataset.msg):h?L('msgHouse').replace('%s',h):L('msg');
     a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
   });
   document.getElementById('tabs').innerHTML=Object.keys(albums).map(a=>`<button type="button" role="tab" data-a="${a}" aria-selected="${a===album}">${L('tab_'+a)}</button>`).join('');
@@ -395,6 +456,9 @@ function render(){
   const max=180;
   document.getElementById('routes').innerHTML=L('routes').map(r=>`<div class="route"><div><b>${r[0]}</b><small>${r[1]}</small></div><div class="bar"><i style="width:${Math.max(8,r[3]/max*100)}%"></i></div><em>${r[2]}</em></div>`).join('');
   document.getElementById('walk').innerHTML=L('walk').map(r=>`<div><span>${r[0]}</span><span class="bar"><i style="width:${r[2]/50*100}%"></i></span><em>${r[1]}</em></div>`).join('');
+  document.getElementById('ways').innerHTML=L('ways').map(r=>`<article><h3>${r[0]}</h3><p>${r[1]}</p></article>`).join('');
+  document.getElementById('tinc').innerHTML=L('tinc').map(x=>`<li>${x}</li>`).join('');
+  document.getElementById('tours').innerHTML=TOURS.map(t=>`<article class="tour"><h3>${t[0]}</h3>${t[1].length?`<ul>${t[1].map(s=>`<li>${s}</li>`).join('')}</ul>`:`<ul><li>${L('tstops')}</li></ul>`}<p>${t[2]===null?L('tboth'):t[2]?L('tlunch')+' '+t[2]:L('tlunch2')}</p></article>`).join('');
   document.getElementById('info').innerHTML=L('info').map(r=>`<article><h3>${r[0]}</h3><p>${r[1]}</p></article>`).join('');
 }
 function setLang(l){lang=l;try{localStorage.setItem('rig-lang',l)}catch(e){}render()}
