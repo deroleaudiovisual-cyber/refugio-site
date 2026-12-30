@@ -6,7 +6,7 @@ pt: {
   msgHouse: 'Olá! Vi o site do Refúgio Ilha Grande e gostaria de consultar disponibilidade da Casa %s. Datas: ... Pessoas: ...',
   galAlt: 'Foto do Refúgio Ilha Grande',
   tab_praia: 'A praia', tab_saracura: 'Casa Saracura', tab_tangara: 'Casa Tangará',
-  yes: ['Wi-Fi Starlink','Roupa de cama e toalhas','Chuveiro quente','Ventilador em todos os quartos','Cozinha equipada com geladeira e freezer','Café, açúcar, sal e azeite','Stand up paddle','Snorkel','Cadeiras e guarda-sol','Drinque de cortesia no Marola','Pet friendly, com aviso prévio'],
+  yes: ['Wi-Fi Starlink','Roupa de cama e toalhas','Chuveiro quente','Ventilador em todos os quartos','Cozinha equipada com geladeira e freezer','Açúcar, sal e azeite','Stand up paddle','Snorkel','Cadeiras e guarda-sol','Drinque de cortesia no Marola','Pet friendly, com aviso prévio'],
   no: ['Ar-condicionado','Piscina','Limpeza durante a estadia','Mercado por perto'],
   routes: [
     ['Vila do Abraão','Lancha privativa','15–20 min',20],
@@ -68,7 +68,7 @@ en: {
   msgHouse:'Hi! I saw the Refúgio Ilha Grande website and would like to check availability for Casa %s. Dates: ... Guests: ...',
   galAlt:'Refúgio Ilha Grande photo',
   tab_praia:'The beach', tab_saracura:'Casa Saracura', tab_tangara:'Casa Tangará',
-  yes:['Starlink Wi-Fi','Bed linen and towels','Hot shower','Fans in every room','Equipped kitchen with fridge and freezer','Coffee, sugar, salt and oil','Stand up paddle','Snorkel gear','Beach chairs and umbrellas','Complimentary cocktail at Marola','Pet friendly, with prior notice'],
+  yes:['Starlink Wi-Fi','Bed linen and towels','Hot shower','Fans in every room','Equipped kitchen with fridge and freezer','Sugar, salt and oil','Stand up paddle','Snorkel gear','Beach chairs and umbrellas','Complimentary cocktail at Marola','Pet friendly, with prior notice'],
   no:['Air conditioning','Pool','Cleaning during your stay','Shops nearby'],
   routes:[
     ['Vila do Abraão','Private boat','15–20 min',20],
@@ -130,7 +130,7 @@ es: {
   msgHouse:'¡Hola! Vi la web del Refúgio Ilha Grande y quisiera consultar disponibilidad de la Casa %s. Fechas: ... Personas: ...',
   galAlt:'Foto del Refúgio Ilha Grande',
   tab_praia:'La playa', tab_saracura:'Casa Saracura', tab_tangara:'Casa Tangará',
-  yes:['Wi-Fi Starlink','Ropa de cama y toallas','Ducha caliente','Ventilador en todos los cuartos','Cocina equipada con heladera y freezer','Café, azúcar, sal y aceite','Stand up paddle','Snorkel','Sillas y sombrillas','Cóctel de cortesía en el Marola','Pet friendly, con aviso previo'],
+  yes:['Wi-Fi Starlink','Ropa de cama y toallas','Ducha caliente','Ventilador en todos los cuartos','Cocina equipada con heladera y freezer','Azúcar, sal y aceite','Stand up paddle','Snorkel','Sillas y sombrillas','Cóctel de cortesía en el Marola','Pet friendly, con aviso previo'],
   no:['Aire acondicionado','Pileta','Limpieza durante la estadía','Supermercado cerca'],
   routes:[
     ['Vila do Abraão','Lancha privada','15–20 min',20],
